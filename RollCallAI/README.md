@@ -1,10 +1,7 @@
 ##  Smart Attendance Management system using Face👦🏻👧 Recognition 
 Face Recognition Based Smart Attendance System. It is not only mark your attendance but also send notification via mail & sms. It also contain pre-defined instruction chatbot. UI is build using Tkinter which is very popular Framework of Python used to build Desktop applications.
 
-## Hi, I'm Harshit Jain! 👋
-
-- my PortFolio Website[@Harshit Jain](https://branium.epizy.com/)
-
+## Hi, I'm Tushar Jain! 👋
 
 Requirements
 ----------------------------------
